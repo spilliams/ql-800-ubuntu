@@ -183,9 +183,9 @@ def main():
 
     uuid = sys.argv[2] if len(sys.argv) > 2 else sys.argv[1]
 
-    if uuid and not all(c.isalnum() for c in uuid):
-        print("Error: UUID must contain only letters and digits", file=sys.stderr)
-        sys.exit(1)
+    # if uuid and not all(c.isalnum() for c in uuid):
+    #     print("Error: UUID must contain only letters and digits", file=sys.stderr)
+    #     sys.exit(1)
 
     tape_designation = '62'
     tape_width_px, _ = ql800.label_size_px(tape_designation)
